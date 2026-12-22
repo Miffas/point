@@ -1,0 +1,21 @@
+{
+  "name": "point",
+  "version": "1.0.0",
+  "description": "use localstorage and ws to exchange scores",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Miffas/point.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Miffas/point/issues"
+  },
+  "homepage": "https://github.com/Miffas/point#readme"
+}
